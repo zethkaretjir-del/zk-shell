@@ -1,3 +1,4 @@
+ HEAD
 # 🐚 ZK-Shell - The Ultimate Termux Scripting Framework
 
 **ZK-Shell** is a lightweight, pure Python framework designed to make your Termux scripting experience **beautiful**, **easy**, and **powerful**. It wraps common Termux:API functions and provides elegant terminal utilities.
@@ -51,3 +52,6 @@ RianModss (Zeth Karetji)
 📝 License
 
 MIT License - See LICENSE file.
+
+# zk-shell
+ d616d7e6baf16a4e6065c058d02f30ab307ef024
